@@ -8,5 +8,9 @@ wheels/
 
 uv.lock
 
+*.sqlite3
+
+.idea
+
 # Virtual environments
 .venv
