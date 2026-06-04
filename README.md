@@ -14,4 +14,4 @@
 
 ## run queries
 
-   psql "postgresql://postgres:postgres@localhost:5432/mydb" < rownumber.sql 
+    psql "postgresql://postgres:postgres@localhost:5432/mydb" < rownumber.sql 
